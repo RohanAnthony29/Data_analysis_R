@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/processed/*.rds
+data/processed/*.csv
+figures/*.png
+reports/*.md
+reports/*.html
